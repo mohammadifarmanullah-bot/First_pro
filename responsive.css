@@ -1,0 +1,41 @@
+/* mobile resopnsive */
+@media (max-width:767px){
+    .first-section{
+        height: 850px;
+    }
+    .hero_img{
+        height: 400px;
+        padding-top: 20px;
+    }
+    
+    .textdiv h1{
+        font-size: 3rem;
+        font-weight: 400;
+    }
+    .textdiv p{
+        font-size: 1rem;
+
+    }
+}
+
+/* tablet responsive  */
+
+@media (min-width:768px) and (max-width:912px){
+    .first-section{
+        height: 900px;
+    }
+    .hero_img{
+        height: 500px;
+        padding-top: 20px;
+    }
+    
+    .textdiv h1{
+        font-size: 3.4rem;
+        font-weight: 500;
+    }
+    .textdiv p{
+        font-size: 1.2rem;
+
+    }
+
+}
